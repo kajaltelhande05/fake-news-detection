@@ -1,5 +1,4 @@
 from flask import Flask, render_template, request
-import joblib
 
 # Initialize Flask app
 app = Flask(__name__)
